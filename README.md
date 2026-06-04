@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard for analyzing Hospital Emergency Room data, built to track patient metrics, wait times, admission patterns, and department referrals on a monthly basis.
 
-![Dashboard Preview](dashboard_screenshot.png)
+![Dashboard Preview](https://github.com/KundanPw/hospital-er-dashboard-excel/blob/main/Screenshot%202026-06-04%20134839.png)
 
 ---
 
